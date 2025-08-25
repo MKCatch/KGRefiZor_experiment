@@ -1,0 +1,1264 @@
+{
+    "entities": [
+        {
+            "name": "dumbledore",
+            "type": "people"
+        },
+        {
+            "name": "mcgonagall",
+            "type": "people"
+        },
+        {
+            "name": "hagrid",
+            "type": "people"
+        },
+        {
+            "name": "sirius black",
+            "type": "people"
+        },
+        {
+            "name": "harry potter",
+            "type": "people"
+        },
+        {
+            "name": "dursley",
+            "type": "people"
+        },
+        {
+            "name": "petunia dursley",
+            "type": "people"
+        },
+        {
+            "name": "dudley dursley",
+            "type": "people"
+        },
+        {
+            "name": "james potter",
+            "type": "people"
+        },
+        {
+            "name": "lily potter",
+            "type": "people"
+        },
+        {
+            "name": "voldemort",
+            "type": "people"
+        },
+        {
+            "name": "albus dumbledore",
+            "type": "people"
+        },
+        {
+            "name": "uncle vernon dursley",
+            "type": "people"
+        },
+        {
+            "name": "aunt petunia dursley",
+            "type": "people"
+        },
+        {
+            "name": "piers polkiss",
+            "type": "people"
+        },
+        {
+            "name": "the dursleys",
+            "type": "people"
+        },
+        {
+            "name": "boa constrictor",
+            "type": "people"
+        },
+        {
+            "name": "dennis polkiss",
+            "type": "people"
+        },
+        {
+            "name": "malcolm",
+            "type": "people"
+        },
+        {
+            "name": "gordon",
+            "type": "people"
+        },
+        {
+            "name": "toothless old man",
+            "type": "people"
+        },
+        {
+            "name": "quirrell",
+            "type": "people"
+        },
+        {
+            "name": "dursleys",
+            "type": "people"
+        },
+        {
+            "name": "dudley",
+            "type": "people"
+        },
+        {
+            "name": "ollivander",
+            "type": "people"
+        },
+        {
+            "name": "potter",
+            "type": "people"
+        },
+        {
+            "name": "griphook",
+            "type": "people"
+        },
+        {
+            "name": "madam malkin",
+            "type": "people"
+        },
+        {
+            "name": "aunt petunia",
+            "type": "people"
+        },
+        {
+            "name": "uncle vernon",
+            "type": "people"
+        },
+        {
+            "name": "hedwig",
+            "type": "people"
+        },
+        {
+            "name": "fred weasley",
+            "type": "people"
+        },
+        {
+            "name": "george weasley",
+            "type": "people"
+        },
+        {
+            "name": "ron weasley",
+            "type": "people"
+        },
+        {
+            "name": "percy weasley",
+            "type": "people"
+        },
+        {
+            "name": "bill weasley",
+            "type": "people"
+        },
+        {
+            "name": "charlie weasley",
+            "type": "people"
+        },
+        {
+            "name": "draco malfoy",
+            "type": "people"
+        },
+        {
+            "name": "crabbe",
+            "type": "people"
+        },
+        {
+            "name": "goyle",
+            "type": "people"
+        },
+        {
+            "name": "hermione granger",
+            "type": "people"
+        },
+        {
+            "name": "neville longbottom",
+            "type": "people"
+        },
+        {
+            "name": "ginny weasley",
+            "type": "people"
+        },
+        {
+            "name": "professor mcgonagall",
+            "type": "people"
+        },
+        {
+            "name": "professor snape",
+            "type": "people"
+        },
+        {
+            "name": "peeves",
+            "type": "people"
+        },
+        {
+            "name": "nearly headless nick",
+            "type": "people"
+        },
+        {
+            "name": "malfoy",
+            "type": "people"
+        },
+        {
+            "name": "seamus finnigan",
+            "type": "people"
+        },
+        {
+            "name": "fang",
+            "type": "people"
+        },
+        {
+            "name": "snape",
+            "type": "people"
+        },
+        {
+            "name": "fitch",
+            "type": "people"
+        },
+        {
+            "name": "mrs. norris",
+            "type": "people"
+        },
+        {
+            "name": "professor binns",
+            "type": "people"
+        },
+        {
+            "name": "professor flitwick",
+            "type": "people"
+        },
+        {
+            "name": "oliver wood",
+            "type": "people"
+        },
+        {
+            "name": "filch",
+            "type": "people"
+        },
+        {
+            "name": "severus snape",
+            "type": "people"
+        },
+        {
+            "name": "dean thomas",
+            "type": "people"
+        },
+        {
+            "name": "the fat lady",
+            "type": "people"
+        },
+        {
+            "name": "pansy parkinson",
+            "type": "people"
+        },
+        {
+            "name": "lee jordan",
+            "type": "people"
+        },
+        {
+            "name": "madam pomfrey",
+            "type": "people"
+        },
+        {
+            "name": "professor quirrell",
+            "type": "people"
+        },
+        {
+            "name": "professor dumbledore",
+            "type": "people"
+        },
+        {
+            "name": "lavender brown",
+            "type": "people"
+        },
+        {
+            "name": "parvati patil",
+            "type": "people"
+        },
+        {
+            "name": "nicolas flamel",
+            "type": "people"
+        },
+        {
+            "name": "rubeus hagrid",
+            "type": "people"
+        },
+        {
+            "name": "marcus flint",
+            "type": "people"
+        },
+        {
+            "name": "terence higgs",
+            "type": "people"
+        },
+        {
+            "name": "madam pince",
+            "type": "people"
+        },
+        {
+            "name": "perenelle flamel",
+            "type": "people"
+        },
+        {
+            "name": "norbert",
+            "type": "people"
+        },
+        {
+            "name": "professor sprout",
+            "type": "people"
+        },
+        {
+            "name": "bane",
+            "type": "people"
+        },
+        {
+            "name": "ronan",
+            "type": "people"
+        },
+        {
+            "name": "firenze",
+            "type": "people"
+        },
+        {
+            "name": "lord voldemort",
+            "type": "people"
+        },
+        {
+            "name": "flitwick",
+            "type": "people"
+        },
+        {
+            "name": "sprout",
+            "type": "people"
+        },
+        {
+            "name": "the bloody baron",
+            "type": "people"
+        }
+    ],
+    "relations": [
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "harry potter",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "hagrid",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "mcgonagall",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "sirius black",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "harry potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "james potter",
+            "targetentity": "harry potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "lily potter",
+            "targetentity": "harry potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "voldemort",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "dursley",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "petunia dursley",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "dudley dursley",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "james potter",
+            "targetentity": "lily potter",
+            "relationtype": "romantic"
+        },
+        {
+            "sourceentity": "voldemort",
+            "targetentity": "james potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "voldemort",
+            "targetentity": "lily potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "dudley dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "uncle vernon dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "aunt petunia dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "the dursleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dudley dursley",
+            "targetentity": "piers polkiss",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "dudley dursley",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "piers polkiss",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "the dursleys",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "boa constrictor",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "uncle vernon dursley",
+            "targetentity": "dudley dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "uncle vernon dursley",
+            "targetentity": "harry potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "aunt petunia dursley",
+            "targetentity": "dudley dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "aunt petunia dursley",
+            "targetentity": "harry potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "uncle vernon dursley",
+            "targetentity": "aunt petunia dursley",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "uncle vernon dursley",
+            "targetentity": "dudley dursley",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "uncle vernon dursley",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "dudley dursley",
+            "targetentity": "dennis polkiss",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "dudley dursley",
+            "targetentity": "malcolm",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "dudley dursley",
+            "targetentity": "gordon",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "uncle vernon dursley",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "aunt petunia dursley",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "toothless old man",
+            "targetentity": "uncle vernon dursley",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "lily potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "james potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "uncle vernon dursley",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "aunt petunia dursley",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "harry potter",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "dursleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "quirrell",
+            "targetentity": "harry potter",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "ollivander",
+            "targetentity": "hagrid",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "griphook",
+            "targetentity": "hagrid",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "madam malkin",
+            "targetentity": "hagrid",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "voldemort",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "voldemort",
+            "targetentity": "dursleys",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "aunt petunia",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "uncle vernon",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "ron weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "neville longbottom",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "hagrid",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "dumbledore",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "draco malfoy",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "draco malfoy",
+            "targetentity": "crabbe",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "draco malfoy",
+            "targetentity": "goyle",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville longbottom",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron weasley",
+            "targetentity": "ginny weasley",
+            "relationtype": "romantic"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "ron weasley",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor mcgonagall",
+            "targetentity": "percy weasley",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor snape",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "professor mcgonagall",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "peeves",
+            "targetentity": "percy weasley",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "nearly headless nick",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "seamus finnigan",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "fang",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "mcgonagall",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "charlie weasley",
+            "targetentity": "ron weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred weasley",
+            "targetentity": "ron weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "ron weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fitch",
+            "targetentity": "mrs. norris",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "harry potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "draco malfoy",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "harry potter",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "professor mcgonagall",
+            "targetentity": "oliver wood",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "oliver wood",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "ron weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "peeves",
+            "targetentity": "filch",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "mrs. norris",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "charlie weasley",
+            "targetentity": "harry potter",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "severus snape",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "percy weasley",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "fred weasley",
+            "targetentity": "harry potter",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "harry potter",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "dean thomas",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "pansy parkinson",
+            "targetentity": "draco malfoy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "draco malfoy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "draco malfoy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "lee jordan",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron weasley",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron weasley",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "professor mcgonagall",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor mcgonagall",
+            "targetentity": "ron weasley",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor mcgonagall",
+            "targetentity": "hermione granger",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor snape",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor snape",
+            "targetentity": "ron weasley",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor snape",
+            "targetentity": "hermione granger",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor quirrell",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor quirrell",
+            "targetentity": "ron weasley",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor quirrell",
+            "targetentity": "hermione granger",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor dumbledore",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor dumbledore",
+            "targetentity": "ron weasley",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "professor dumbledore",
+            "targetentity": "hermione granger",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "ron weasley",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "hermione granger",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "oliver wood",
+            "targetentity": "harry potter",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "oliver wood",
+            "targetentity": "ron weasley",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "oliver wood",
+            "targetentity": "hermione granger",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "seamus finnigan",
+            "targetentity": "ron weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "seamus finnigan",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "lavender brown",
+            "targetentity": "parvati patil",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "lavender brown",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "lavender brown",
+            "targetentity": "ron weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "lavender brown",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "parvati patil",
+            "targetentity": "lavender brown",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "parvati patil",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "parvati patil",
+            "targetentity": "ron weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "parvati patil",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "charlie weasley",
+            "targetentity": "ron weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "albus dumbledore",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "severus snape",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "severus snape",
+            "targetentity": "albus dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "rubeus hagrid",
+            "targetentity": "albus dumbledore",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "marcus flint",
+            "targetentity": "terence higgs",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "lee jordan",
+            "targetentity": "professor mcgonagall",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "professor quirrell",
+            "targetentity": "albus dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "dumbledore",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "madam pince",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "quirrell",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "percy weasley",
+            "targetentity": "ron weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "bill weasley",
+            "targetentity": "ron weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "hermione granger",
+            "relationtype": "romantic"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "snape",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "snape",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "ron weasley",
+            "targetentity": "seamus finnigan",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "seamus finnigan",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "quirrell",
+            "targetentity": "severus snape",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "severus snape",
+            "targetentity": "quirrell",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "nicolas flamel",
+            "targetentity": "perenelle flamel",
+            "relationtype": "romantic"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "severus snape",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "fred weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "george weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "norbert",
+            "targetentity": "hagrid",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hedwig",
+            "targetentity": "harry potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "professor mcgonagall",
+            "targetentity": "dumbledore",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "madam pomfrey",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "professor sprout",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "professor flitwick",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "charlie weasley",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "peeves",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "norbert",
+            "targetentity": "hagrid",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "quirrell",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "bane",
+            "targetentity": "ronan",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "firenze",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "lord voldemort",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "dumbledore",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "peeves",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "mcgonagall",
+            "targetentity": "dumbledore",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "flitwick",
+            "targetentity": "dumbledore",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "sprout",
+            "targetentity": "dumbledore",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "the fat lady",
+            "targetentity": "dumbledore",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "mrs. norris",
+            "targetentity": "filch",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "the bloody baron",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "professor binns",
+            "targetentity": "dumbledore",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "quirrell",
+            "targetentity": "harry potter",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "dudley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "snape",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "nicolas flamel",
+            "targetentity": "perenelle flamel",
+            "relationtype": "colleague"
+        },
+        {
+            "sourceentity": "fred weasley",
+            "targetentity": "george weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "ron weasley",
+            "targetentity": "ginny weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "ginny weasley",
+            "relationtype": "romantic"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "harry potter",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "quirrell",
+            "relationtype": "superior-subordinate"
+        },
+        {
+            "sourceentity": "quirrell",
+            "targetentity": "dumbledore",
+            "relationtype": "antagonistic"
+        }
+    ]
+}

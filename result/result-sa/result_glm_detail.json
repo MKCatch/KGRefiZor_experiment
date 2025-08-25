@@ -1,0 +1,985 @@
+{
+    "entities": [
+        {
+            "name": "software architecture",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "layered pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "shared-data pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "client-server pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "multi-tier pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "competence center pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "platform pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "information hiding",
+            "type": "quality attribute"
+        },
+        {
+            "name": "separation of concerns",
+            "type": "quality attribute"
+        },
+        {
+            "name": "modifiability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "reliability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "performance",
+            "type": "quality attribute"
+        },
+        {
+            "name": "availability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "security",
+            "type": "quality attribute"
+        },
+        {
+            "name": "quality attribute",
+            "type": "quality attribute"
+        },
+        {
+            "name": "architectural pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "quality attribute",
+            "type": "quality attribute"
+        },
+        {
+            "name": "performance",
+            "type": "quality attribute"
+        },
+        {
+            "name": "availability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "modifiability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "security",
+            "type": "quality attribute"
+        },
+        {
+            "name": "testability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "usability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "interoperability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "configurability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "portability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "design decision",
+            "type": "tactic"
+        },
+        {
+            "name": "allocation of responsibilities",
+            "type": "tactic"
+        },
+        {
+            "name": "coordination model",
+            "type": "tactic"
+        },
+        {
+            "name": "data model",
+            "type": "tactic"
+        },
+        {
+            "name": "resource management",
+            "type": "tactic"
+        },
+        {
+            "name": "mapping among architectural elements",
+            "type": "tactic"
+        },
+        {
+            "name": "binding time decisions",
+            "type": "tactic"
+        },
+        {
+            "name": "choice of technology",
+            "type": "tactic"
+        },
+        {
+            "name": "architectural pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "reliability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "confidentiality",
+            "type": "quality attribute"
+        },
+        {
+            "name": "integrity",
+            "type": "quality attribute"
+        },
+        {
+            "name": "fault tolerance",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "redundancy",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "self-repair",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "monitoring",
+            "type": "tactic"
+        },
+        {
+            "name": "recovery",
+            "type": "tactic"
+        },
+        {
+            "name": "prevention",
+            "type": "tactic"
+        },
+        {
+            "name": "syntactic interoperability",
+            "type": "tactic"
+        },
+        {
+            "name": "semantic interoperability",
+            "type": "tactic"
+        },
+        {
+            "name": "system of systems (sos)",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "soap",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "rest",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "change",
+            "type": "tactic"
+        },
+        {
+            "name": "cost",
+            "type": "quality attribute"
+        },
+        {
+            "name": "risk",
+            "type": "quality attribute"
+        },
+        {
+            "name": "coupling",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "cohesion",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "binding time",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "module size",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "externalization",
+            "type": "tactic"
+        },
+        {
+            "name": "scalability",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "concurrency",
+            "type": "tactic"
+        },
+        {
+            "name": "event rate management",
+            "type": "tactic"
+        },
+        {
+            "name": "priority management",
+            "type": "tactic"
+        },
+        {
+            "name": "data caching",
+            "type": "tactic"
+        },
+        {
+            "name": "load balancing",
+            "type": "tactic"
+        },
+        {
+            "name": "thread scheduling",
+            "type": "tactic"
+        },
+        {
+            "name": "authentication",
+            "type": "tactic"
+        },
+        {
+            "name": "nonrepudiation",
+            "type": "tactic"
+        },
+        {
+            "name": "authorization",
+            "type": "tactic"
+        },
+        {
+            "name": "detect intrusion",
+            "type": "tactic"
+        },
+        {
+            "name": "detect service denial",
+            "type": "tactic"
+        },
+        {
+            "name": "verify message integrity",
+            "type": "tactic"
+        },
+        {
+            "name": "detect message delay",
+            "type": "tactic"
+        },
+        {
+            "name": "identify actors",
+            "type": "tactic"
+        },
+        {
+            "name": "limit access",
+            "type": "tactic"
+        },
+        {
+            "name": "limit exposure",
+            "type": "tactic"
+        },
+        {
+            "name": "encrypt data",
+            "type": "tactic"
+        },
+        {
+            "name": "revoke access",
+            "type": "tactic"
+        },
+        {
+            "name": "recover from attacks",
+            "type": "tactic"
+        },
+        {
+            "name": "testing",
+            "type": "tactic"
+        },
+        {
+            "name": "software testability",
+            "type": "tactic"
+        },
+        {
+            "name": "test harness",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "usability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "learning system features",
+            "type": "tactic"
+        },
+        {
+            "name": "using a system efficiently",
+            "type": "tactic"
+        },
+        {
+            "name": "minimizing the impact of errors",
+            "type": "tactic"
+        },
+        {
+            "name": "adapting the system to user needs",
+            "type": "tactic"
+        },
+        {
+            "name": "increasing confidence and satisfaction",
+            "type": "tactic"
+        },
+        {
+            "name": "user initiative",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "system initiative",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "mixed initiative",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "model-view-controller (mvc)",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "binding time",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "choice of technology",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "scalability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "compatibility",
+            "type": "quality attribute"
+        },
+        {
+            "name": "architectural patterns and tactics",
+            "type": "tactic"
+        },
+        {
+            "name": "software architect",
+            "type": "quality attribute"
+        },
+        {
+            "name": "layered pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "broker pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "model-view-controller (mvc) pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "pipe-and-filter pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "client-server pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "peer-to-peer pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "service-oriented architecture (soa) pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "publish-subscribe pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "shared-data pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "map-reduce pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "multi-tier pattern",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "quality attribute analysis",
+            "type": "tactic"
+        },
+        {
+            "name": "testability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "interoperability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "broker pattern",
+            "type": "architectural pattern"
+        }
+    ],
+    "relations": [
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "information hiding",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "separation of concerns",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "reliability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "availability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "security",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "layered pattern",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "shared-data pattern",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "client-server pattern",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "multi-tier pattern",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "competence center pattern",
+            "targetentity": "security",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "platform pattern",
+            "targetentity": "reliability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "quality attribute",
+            "targetentity": "architectural pattern",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "quality attribute",
+            "targetentity": "architectural pattern",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "performance",
+            "targetentity": "design decision",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "availability",
+            "targetentity": "design decision",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "modifiability",
+            "targetentity": "design decision",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "security",
+            "targetentity": "design decision",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "testability",
+            "targetentity": "design decision",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "design decision",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "interoperability",
+            "targetentity": "design decision",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "configurability",
+            "targetentity": "design decision",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "portability",
+            "targetentity": "design decision",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "allocation of responsibilities",
+            "targetentity": "quality attribute",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "coordination model",
+            "targetentity": "quality attribute",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "data model",
+            "targetentity": "quality attribute",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "resource management",
+            "targetentity": "quality attribute",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "mapping among architectural elements",
+            "targetentity": "quality attribute",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "binding time decisions",
+            "targetentity": "quality attribute",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "choice of technology",
+            "targetentity": "quality attribute",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "architectural pattern",
+            "targetentity": "quality attribute",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "availability",
+            "targetentity": "reliability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "availability",
+            "targetentity": "security",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "availability",
+            "targetentity": "confidentiality",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "availability",
+            "targetentity": "integrity",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "fault tolerance",
+            "targetentity": "availability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "redundancy",
+            "targetentity": "availability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "self-repair",
+            "targetentity": "availability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "monitoring",
+            "targetentity": "availability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "recovery",
+            "targetentity": "availability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "prevention",
+            "targetentity": "availability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "interoperability",
+            "targetentity": "system of systems (sos)",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "interoperability",
+            "targetentity": "soap",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "interoperability",
+            "targetentity": "rest",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "syntactic interoperability",
+            "targetentity": "soap",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "semantic interoperability",
+            "targetentity": "rest",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "soap",
+            "targetentity": "rest",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "modifiability",
+            "targetentity": "change",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "change",
+            "targetentity": "cost",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "change",
+            "targetentity": "risk",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "module size",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "cohesion",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "coupling",
+            "targetentity": "modifiability",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "binding time",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "externalization",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "performance",
+            "targetentity": "scalability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "concurrency",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "resource management",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "event rate management",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "priority management",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "data caching",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "load balancing",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "thread scheduling",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "confidentiality",
+            "targetentity": "authentication",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "integrity",
+            "targetentity": "nonrepudiation",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "availability",
+            "targetentity": "authorization",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "detect intrusion",
+            "targetentity": "detect service denial",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "detect intrusion",
+            "targetentity": "verify message integrity",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "detect intrusion",
+            "targetentity": "detect message delay",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "identify actors",
+            "targetentity": "limit access",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "limit exposure",
+            "targetentity": "encrypt data",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "revoke access",
+            "targetentity": "recover from attacks",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software testability",
+            "targetentity": "testing",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "test harness",
+            "targetentity": "testing",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "learning system features",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "using a system efficiently",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "minimizing the impact of errors",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "adapting the system to user needs",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "increasing confidence and satisfaction",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "user initiative",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "system initiative",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "mixed initiative",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "model-view-controller (mvc)",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "binding time",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "compatibility",
+            "targetentity": "interoperability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "architectural patterns and tactics",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "layered pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "broker pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "model-view-controller (mvc) pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "pipe-and-filter pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "client-server pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "peer-to-peer pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "service-oriented architecture (soa) pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "publish-subscribe pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "shared-data pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "map-reduce pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "multi-tier pattern",
+            "targetentity": "software architect",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "quality attribute analysis",
+            "targetentity": "performance",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "quality attribute analysis",
+            "targetentity": "availability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "quality attribute analysis",
+            "targetentity": "security",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "quality attribute analysis",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "quality attribute analysis",
+            "targetentity": "usability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "quality attribute analysis",
+            "targetentity": "testability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "quality attribute analysis",
+            "targetentity": "interoperability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "broker pattern",
+            "targetentity": "availability",
+            "relationtype": "improve"
+        }
+    ]
+}

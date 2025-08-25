@@ -1,0 +1,620 @@
+{
+  "entities": [
+    {
+      "name": "availability",
+      "type": "quality attribute"
+    },
+    {
+      "name": "security",
+      "type": "quality attribute"
+    },
+    {
+      "name": "performance",
+      "type": "quality attribute"
+    },
+    {
+      "name": "detect faults",
+      "type": "tactic"
+    },
+    {
+      "name": "recover from faults",
+      "type": "tactic"
+    },
+    {
+      "name": "prevent faults",
+      "type": "tactic"
+    },
+    {
+      "name": "ping/echo",
+      "type": "tactic"
+    },
+    {
+      "name": "heartbeat",
+      "type": "tactic"
+    },
+    {
+      "name": "interoperability",
+      "type": "quality attribute"
+    },
+    {
+      "name": "discover service",
+      "type": "tactic"
+    },
+    {
+      "name": "orchestrate",
+      "type": "tactic"
+    },
+    {
+      "name": "tailor interface",
+      "type": "tactic"
+    },
+    {
+      "name": "soap",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "rest",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "semantic interoperability",
+      "type": "quality attribute"
+    },
+    {
+      "name": "modifiability",
+      "type": "quality attribute"
+    },
+    {
+      "name": "split module",
+      "type": "tactic"
+    },
+    {
+      "name": "encapsulate",
+      "type": "tactic"
+    },
+    {
+      "name": "use an intermediary",
+      "type": "tactic"
+    },
+    {
+      "name": "restrict dependencies",
+      "type": "tactic"
+    },
+    {
+      "name": "refactor",
+      "type": "tactic"
+    },
+    {
+      "name": "abstract common services",
+      "type": "tactic"
+    },
+    {
+      "name": "defer binding",
+      "type": "tactic"
+    },
+    {
+      "name": "publish-subscribe",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "introduce concurrency",
+      "type": "tactic"
+    },
+    {
+      "name": "manage sampling rate",
+      "type": "tactic"
+    },
+    {
+      "name": "limit event response",
+      "type": "tactic"
+    },
+    {
+      "name": "prioritize events",
+      "type": "tactic"
+    },
+    {
+      "name": "reduce overhead",
+      "type": "tactic"
+    },
+    {
+      "name": "bound execution times",
+      "type": "tactic"
+    },
+    {
+      "name": "increase resource efficiency",
+      "type": "tactic"
+    },
+    {
+      "name": "maintain multiple copies",
+      "type": "tactic"
+    },
+    {
+      "name": "map-reduce",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "p2p",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "confidentiality",
+      "type": "quality attribute"
+    },
+    {
+      "name": "authentication",
+      "type": "tactic"
+    },
+    {
+      "name": "nonrepudiation",
+      "type": "tactic"
+    },
+    {
+      "name": "authorization",
+      "type": "tactic"
+    },
+    {
+      "name": "detect intrusion",
+      "type": "tactic"
+    },
+    {
+      "name": "detect service denial",
+      "type": "tactic"
+    },
+    {
+      "name": "encrypt data",
+      "type": "tactic"
+    },
+    {
+      "name": "separate entities",
+      "type": "tactic"
+    },
+    {
+      "name": "lock computer",
+      "type": "tactic"
+    },
+    {
+      "name": "inform actors",
+      "type": "tactic"
+    },
+    {
+      "name": "recover from attacks",
+      "type": "tactic"
+    },
+    {
+      "name": "testability",
+      "type": "quality attribute"
+    },
+    {
+      "name": "test harness",
+      "type": "tactic"
+    },
+    {
+      "name": "simian army",
+      "type": "tactic"
+    },
+    {
+      "name": "control and observe system state",
+      "type": "tactic"
+    },
+    {
+      "name": "usability",
+      "type": "quality attribute"
+    },
+    {
+      "name": "user initiative",
+      "type": "tactic"
+    },
+    {
+      "name": "system initiative",
+      "type": "tactic"
+    },
+    {
+      "name": "mixed initiative",
+      "type": "tactic"
+    },
+    {
+      "name": "mvc (model-view-controller)",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "prototype",
+      "type": "tactic"
+    },
+    {
+      "name": "cancel",
+      "type": "tactic"
+    },
+    {
+      "name": "undo",
+      "type": "tactic"
+    },
+    {
+      "name": "pause/resume",
+      "type": "tactic"
+    },
+    {
+      "name": "aggregate",
+      "type": "tactic"
+    },
+    {
+      "name": "maintain task model",
+      "type": "tactic"
+    },
+    {
+      "name": "maintain user model",
+      "type": "tactic"
+    },
+    {
+      "name": "maintain system model",
+      "type": "tactic"
+    },
+    {
+      "name": "broker",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "increase available resources",
+      "type": "tactic"
+    },
+    {
+      "name": "load balancing",
+      "type": "tactic"
+    },
+    {
+      "name": "scheduling resources",
+      "type": "tactic"
+    }
+  ],
+  "relations": [
+    {
+      "relationtype": "improve",
+      "sourceentity": "increase resource efficiency",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "introduce concurrency",
+      "targetentity": "testability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "maintain multiple copies",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "manage sampling rate",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "introduce concurrency",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "maintain multiple copies",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "load balancing",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "reduce overhead",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "map-reduce",
+      "targetentity": "testability"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "p2p",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "abstract common services",
+      "targetentity": "modifiability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "aggregate",
+      "targetentity": "usability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "authentication",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "authorization",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "bound execution times",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "broker",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "broker",
+      "targetentity": "testability"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "broker",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "broker",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "cancel",
+      "targetentity": "usability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "introduce concurrency",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "control and observe system state",
+      "targetentity": "testability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "defer binding",
+      "targetentity": "modifiability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "detect faults",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "detect intrusion",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "detect service denial",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "discover service",
+      "targetentity": "interoperability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "encapsulate",
+      "targetentity": "modifiability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "encrypt data",
+      "targetentity": "confidentiality"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "heartbeat",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "increase available resources",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "increase resource efficiency",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "inform actors",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "limit event response",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "load balancing",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "lock computer",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "maintain multiple copies",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "maintain system model",
+      "targetentity": "usability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "maintain task model",
+      "targetentity": "usability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "maintain user model",
+      "targetentity": "usability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "manage sampling rate",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "map-reduce",
+      "targetentity": "modifiability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "mixed initiative",
+      "targetentity": "usability"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "mvc (model-view-controller)",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "nonrepudiation",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "orchestrate",
+      "targetentity": "interoperability"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "p2p",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "pause/resume",
+      "targetentity": "usability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "ping/echo",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "prevent faults",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "prioritize events",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "prototype",
+      "targetentity": "usability"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "publish-subscribe",
+      "targetentity": "modifiability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "recover from attacks",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "recover from faults",
+      "targetentity": "availability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "reduce overhead",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "refactor",
+      "targetentity": "modifiability"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "rest",
+      "targetentity": "semantic interoperability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "restrict dependencies",
+      "targetentity": "modifiability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "scheduling resources",
+      "targetentity": "performance"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "separate entities",
+      "targetentity": "security"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "simian army",
+      "targetentity": "testability"
+    },
+    {
+      "relationtype": "hinder",
+      "sourceentity": "soap",
+      "targetentity": "semantic interoperability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "split module",
+      "targetentity": "modifiability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "system initiative",
+      "targetentity": "usability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "tailor interface",
+      "targetentity": "interoperability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "test harness",
+      "targetentity": "testability" 
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "undo",
+      "targetentity": "usability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "use an intermediary",
+      "targetentity": "modifiability"
+    },
+    {
+      "relationtype": "improve",
+      "sourceentity": "user initiative",
+      "targetentity": "usability"
+    }
+  ]
+}

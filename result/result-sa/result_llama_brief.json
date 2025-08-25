@@ -1,0 +1,292 @@
+{
+    "entities": [
+        {
+            "name": "system",
+            "type": "tactic"
+        },
+        {
+            "name": "quality attributes",
+            "type": "quality attribute"
+        },
+        {
+            "name": "product qualities",
+            "type": "quality attribute"
+        },
+        {
+            "name": "conceptual integrity",
+            "type": "quality attribute"
+        },
+        {
+            "name": "effectiveness",
+            "type": "quality attribute"
+        },
+        {
+            "name": "efficiency",
+            "type": "quality attribute"
+        },
+        {
+            "name": "freedom from risk",
+            "type": "quality attribute"
+        },
+        {
+            "name": "marketability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "safety",
+            "type": "quality attribute"
+        },
+        {
+            "name": "system quality attributes",
+            "type": "quality attribute"
+        },
+        {
+            "name": "green computing",
+            "type": "quality attribute"
+        },
+        {
+            "name": "manageability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "scenarios",
+            "type": "tactic"
+        },
+        {
+            "name": "design approaches",
+            "type": "tactic"
+        },
+        {
+            "name": "architectural patterns",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "quality subcharacteristics",
+            "type": "quality attribute"
+        },
+        {
+            "name": "pleasure",
+            "type": "quality attribute"
+        },
+        {
+            "name": "comfort",
+            "type": "quality attribute"
+        },
+        {
+            "name": "functional correctness",
+            "type": "quality attribute"
+        },
+        {
+            "name": "functional completeness",
+            "type": "quality attribute"
+        },
+        {
+            "name": "functional appropriateness",
+            "type": "quality attribute"
+        },
+        {
+            "name": "interoperability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "coexistence",
+            "type": "quality attribute"
+        },
+        {
+            "name": "modularity",
+            "type": "quality attribute"
+        },
+        {
+            "name": "availability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "scalability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "usability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "maintainability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "portability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "software safety",
+            "type": "quality attribute"
+        },
+        {
+            "name": "architecture",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "performance",
+            "type": "quality attribute"
+        },
+        {
+            "name": "redundancy tactic",
+            "type": "tactic"
+        },
+        {
+            "name": "heartbeat tactic",
+            "type": "tactic"
+        }
+    ],
+    "relations": [
+        {
+            "sourceentity": "system",
+            "relationtype": "hinder",
+            "targetentity": "architecture"
+        },
+        {
+            "sourceentity": "quality attributes",
+            "relationtype": "improve",
+            "targetentity": "product qualities"
+        },
+        {
+            "sourceentity": "conceptual integrity",
+            "relationtype": "improve",
+            "targetentity": "product qualities"
+        },
+        {
+            "sourceentity": "effectiveness",
+            "relationtype": "improve",
+            "targetentity": "product qualities"
+        },
+        {
+            "sourceentity": "efficiency",
+            "relationtype": "improve",
+            "targetentity": "product qualities"
+        },
+        {
+            "sourceentity": "freedom from risk",
+            "relationtype": "improve",
+            "targetentity": "product qualities"
+        },
+        {
+            "sourceentity": "marketability",
+            "relationtype": "improve",
+            "targetentity": "product qualities"
+        },
+        {
+            "sourceentity": "safety",
+            "relationtype": "improve",
+            "targetentity": "product qualities"
+        },
+        {
+            "sourceentity": "system quality attributes",
+            "relationtype": "improve",
+            "targetentity": "product qualities"
+        },
+        {
+            "sourceentity": "green computing",
+            "relationtype": "improve",
+            "targetentity": "product qualities"
+        },
+        {
+            "sourceentity": "manageability",
+            "relationtype": "improve",
+            "targetentity": "product qualities"
+        },
+        {
+            "sourceentity": "scenarios",
+            "relationtype": "improve",
+            "targetentity": "design approaches"
+        },
+        {
+            "sourceentity": "design approaches",
+            "relationtype": "improve",
+            "targetentity": "architectural patterns"
+        },
+        {
+            "sourceentity": "quality subcharacteristics",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "pleasure",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "comfort",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "functional correctness",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "functional completeness",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "functional appropriateness",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "interoperability",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "coexistence",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "modularity",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "availability",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "scalability",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "usability",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "maintainability",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "portability",
+            "relationtype": "improve",
+            "targetentity": "quality attributes"
+        },
+        {
+            "sourceentity": "software safety",
+            "relationtype": "hinder",
+            "targetentity": "safety"
+        },
+        {
+            "sourceentity": "redundancy tactic",
+            "relationtype": "improve",
+            "targetentity": "availability"
+        },
+        {
+            "sourceentity": "heartbeat tactic",
+            "relationtype": "improve",
+            "targetentity": "availability"
+        }
+    ]
+}

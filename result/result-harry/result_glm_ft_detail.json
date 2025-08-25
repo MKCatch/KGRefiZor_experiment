@@ -1,0 +1,255 @@
+{
+    "entities": [
+        {
+            "name": "dudley",
+            "type": "person"
+        },
+        {
+            "name": "harry",
+            "type": "person"
+        },
+        {
+            "name": "dursleys",
+            "type": "person"
+        },
+        {
+            "name": "dudley dursley",
+            "type": "person"
+        },
+        {
+            "name": "harry potter",
+            "type": "person"
+        },
+        {
+            "name": "petunia",
+            "type": "person"
+        },
+        {
+            "name": "duddy",
+            "type": "person"
+        },
+        {
+            "name": "fred",
+            "type": "person"
+        },
+        {
+            "name": "george",
+            "type": "person"
+        },
+        {
+            "name": "ron",
+            "type": "person"
+        },
+        {
+            "name": "scabbers",
+            "type": "person"
+        },
+        {
+            "name": "hermione granger",
+            "type": "person"
+        },
+        {
+            "name": "neville",
+            "type": "person"
+        },
+        {
+            "name": "fred weasley",
+            "type": "person"
+        },
+        {
+            "name": "george weasley",
+            "type": "person"
+        },
+        {
+            "name": "bill",
+            "type": "person"
+        }
+    ],
+    "relations": [
+        {
+            "sourceentity": "dudley",
+            "targetentity": "harry",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "duddy",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "dudley dursley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "dudley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "harry",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "petunia",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "dudley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "ron",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "ron",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "hermione granger",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "neville",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "harry",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred weasley",
+            "targetentity": "george",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george",
+            "targetentity": "fred weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "fred",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "george weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "scabbers",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "fred",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "george weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "harry",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "ron",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "george weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "scabbers",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "bill",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "dursleys",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "harry",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "ron",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "fred",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "scabbers",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "bill",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "dursleys",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "scabbers",
+            "targetentity": "harry",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "scabbers",
+            "targetentity": "ron",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "scabbers",
+            "targetentity": "fred",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "scabbers",
+            "targetentity": "george weasley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "scabbers",
+            "targetentity": "bill",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "fred weasley",
+            "relationtype": "sibling"
+        }
+    ]
+}

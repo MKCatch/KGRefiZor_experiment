@@ -1,0 +1,635 @@
+{
+    "entities": [
+        {
+            "name": "software architecture",
+            "type": "tactic"
+        },
+        {
+            "name": "software",
+            "type": "tactic"
+        },
+        {
+            "name": "architecture tradeoff analysis method",
+            "type": "tactic"
+        },
+        {
+            "name": "b2b",
+            "type": "tactic"
+        },
+        {
+            "name": "chapter 18",
+            "type": "tactic"
+        },
+        {
+            "name": "chapter 20",
+            "type": "tactic"
+        },
+        {
+            "name": "chapter 4",
+            "type": "tactic"
+        },
+        {
+            "name": "chapter 13",
+            "type": "tactic"
+        },
+        {
+            "name": "chapter 17",
+            "type": "tactic"
+        },
+        {
+            "name": "chapter 21",
+            "type": "tactic"
+        },
+        {
+            "name": "chapter 25",
+            "type": "tactic"
+        },
+        {
+            "name": "chapter 3",
+            "type": "tactic"
+        },
+        {
+            "name": "availability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "mtbf",
+            "type": "quality attribute"
+        },
+        {
+            "name": "mttr",
+            "type": "quality attribute"
+        },
+        {
+            "name": "modifiability",
+            "type": "tactic"
+        },
+        {
+            "name": "table 7.1 modifiability general scenario",
+            "type": "tactic"
+        },
+        {
+            "name": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "type": "tactic"
+        },
+        {
+            "name": "reduce the size of a module",
+            "type": "tactic"
+        },
+        {
+            "name": "increase cohesion",
+            "type": "tactic"
+        },
+        {
+            "name": "reduce coupling",
+            "type": "tactic"
+        },
+        {
+            "name": "encapsulate",
+            "type": "tactic"
+        },
+        {
+            "name": "use an intermediary",
+            "type": "tactic"
+        },
+        {
+            "name": "restrict dependencies",
+            "type": "tactic"
+        },
+        {
+            "name": "refactor",
+            "type": "tactic"
+        },
+        {
+            "name": "abstract common services",
+            "type": "tactic"
+        },
+        {
+            "name": "defer binding",
+            "type": "tactic"
+        },
+        {
+            "name": "choice of technology",
+            "type": "tactic"
+        },
+        {
+            "name": "chapter 21",
+            "type": "quality attribute"
+        },
+        {
+            "name": "usability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "mvc",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "cancel",
+            "type": "tactic"
+        },
+        {
+            "name": "undo",
+            "type": "tactic"
+        },
+        {
+            "name": "pause/resume",
+            "type": "tactic"
+        },
+        {
+            "name": "aggregate",
+            "type": "tactic"
+        },
+        {
+            "name": "maintain task model",
+            "type": "tactic"
+        },
+        {
+            "name": "maintain user model",
+            "type": "tactic"
+        },
+        {
+            "name": "maintain system model",
+            "type": "tactic"
+        },
+        {
+            "name": "one",
+            "type": "quality attribute"
+        },
+        {
+            "name": "chapter 4",
+            "type": "quality attribute"
+        },
+        {
+            "name": "availability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "performance",
+            "type": "quality attribute"
+        },
+        {
+            "name": "rate monotonic analysis",
+            "type": "quality attribute"
+        },
+        {
+            "name": "active redundancy",
+            "type": "tactic"
+        },
+        {
+            "name": "passive redundancy",
+            "type": "tactic"
+        },
+        {
+            "name": "cold spare",
+            "type": "tactic"
+        },
+        {
+            "name": "statistics 101",
+            "type": "quality attribute"
+        },
+        {
+            "name": "mvc",
+            "type": "quality attribute"
+        },
+        {
+            "name": "table 14.1",
+            "type": "quality attribute"
+        },
+        {
+            "name": "table 14.2",
+            "type": "quality attribute"
+        },
+        {
+            "name": "payment card industry",
+            "type": "quality attribute"
+        }
+    ],
+    "relations": [
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "software",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "architecture tradeoff analysis method",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "one",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "b2b",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "chapter 18",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "chapter 20",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "chapter 4",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "chapter 13",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "chapter 17",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "chapter 21",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "chapter 25",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software architecture",
+            "targetentity": "chapter 3",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "software",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "architecture tradeoff analysis method",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "b2b",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "chapter 18",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "chapter 20",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "chapter 4",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "chapter 13",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "chapter 17",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "chapter 21",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "chapter 25",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "chapter 3",
+            "targetentity": "software architecture",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "modifiability",
+            "targetentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "modifiability",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "table 7.1 modifiability general scenario",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "reduce the size of a module",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "increase cohesion",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "reduce coupling",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "encapsulate",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "use an intermediary",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "restrict dependencies",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "refactor",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "abstract common services",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "defer binding",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "defer binding",
+            "targetentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "defer binding",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "encapsulate",
+            "targetentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "encapsulate",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "use an intermediary",
+            "targetentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "use an intermediary",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "restrict dependencies",
+            "targetentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "restrict dependencies",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "refactor",
+            "targetentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "refactor",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "abstract common services",
+            "targetentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "abstract common services",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "reduce coupling",
+            "targetentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "reduce coupling",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "increase cohesion",
+            "targetentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "increase cohesion",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "reduce the size of a module",
+            "targetentity": "table 7.2 checklist to support the design and analysis process for modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "reduce the size of a module",
+            "targetentity": "choice of technology",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "mvc",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "cancel",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "undo",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "pause/resume",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "aggregate",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "maintain task model",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "maintain user model",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "usability",
+            "targetentity": "maintain system model",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "performance",
+            "targetentity": "rate monotonic analysis",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "performance",
+            "targetentity": "availability",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "mtbf",
+            "targetentity": "mttr",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "mtbf",
+            "targetentity": "mttr",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "mttr",
+            "targetentity": "mtbf",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "mttr",
+            "targetentity": "mtbf",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "active redundancy",
+            "targetentity": "mtbf",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "active redundancy",
+            "targetentity": "mttr",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "passive redundancy",
+            "targetentity": "mtbf",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "passive redundancy",
+            "targetentity": "mttr",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "cold spare",
+            "targetentity": "mtbf",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "cold spare",
+            "targetentity": "mttr",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "statistics 101",
+            "targetentity": "mtbf",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "statistics 101",
+            "targetentity": "mttr",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "mvc",
+            "targetentity": "mtbf",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "mvc",
+            "targetentity": "mttr",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "table 14.1",
+            "targetentity": "mtbf",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "table 14.1",
+            "targetentity": "mttr",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "table 14.2",
+            "targetentity": "mtbf",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "table 14.2",
+            "targetentity": "mttr",
+            "relationtype": "hinder"
+        },
+        {
+            "sourceentity": "payment card industry",
+            "targetentity": "mtbf",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "payment card industry",
+            "targetentity": "mttr",
+            "relationtype": "hinder"
+        }
+    ]
+}

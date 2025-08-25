@@ -1,0 +1,2775 @@
+{
+    "entities": [
+        {
+            "name": "harry",
+            "type": "people"
+        },
+        {
+            "name": "dudley",
+            "type": "people"
+        },
+        {
+            "name": "potter",
+            "type": "people"
+        },
+        {
+            "name": "you-know-who",
+            "type": "people"
+        },
+        {
+            "name": "albus dumbledore",
+            "type": "people"
+        },
+        {
+            "name": "mcgonagall",
+            "type": "people"
+        },
+        {
+            "name": "hagrid",
+            "type": "people"
+        },
+        {
+            "name": "voldemort",
+            "type": "people"
+        },
+        {
+            "name": "sirius black",
+            "type": "people"
+        },
+        {
+            "name": "dursleys",
+            "type": "people"
+        },
+        {
+            "name": "mr. dursley",
+            "type": "people"
+        },
+        {
+            "name": "dudley dursley",
+            "type": "people"
+        },
+        {
+            "name": "harry potter",
+            "type": "people"
+        },
+        {
+            "name": "aunt petunia",
+            "type": "people"
+        },
+        {
+            "name": "piers polkiss",
+            "type": "people"
+        },
+        {
+            "name": "marge",
+            "type": "people"
+        },
+        {
+            "name": "vernon",
+            "type": "people"
+        },
+        {
+            "name": "dudley",
+            "type": "person"
+        },
+        {
+            "name": "harry",
+            "type": "person"
+        },
+        {
+            "name": "piers",
+            "type": "person"
+        },
+        {
+            "name": "dennis",
+            "type": "person"
+        },
+        {
+            "name": "malcolm",
+            "type": "person"
+        },
+        {
+            "name": "gordon",
+            "type": "person"
+        },
+        {
+            "name": "vernon",
+            "type": "person"
+        },
+        {
+            "name": "piers polkiss",
+            "type": "person"
+        },
+        {
+            "name": "marge",
+            "type": "person"
+        },
+        {
+            "name": "hogwarts",
+            "type": "people"
+        },
+        {
+            "name": "dumbledore",
+            "type": "people"
+        },
+        {
+            "name": "hagrid",
+            "type": "person"
+        },
+        {
+            "name": "aunt petunia",
+            "type": "person"
+        },
+        {
+            "name": "dumbledore",
+            "type": "person"
+        },
+        {
+            "name": "dursleys",
+            "type": "person"
+        },
+        {
+            "name": "diggle",
+            "type": "person"
+        },
+        {
+            "name": "quirrell",
+            "type": "person"
+        },
+        {
+            "name": "you-know-who",
+            "type": "person"
+        },
+        {
+            "name": "ollivander",
+            "type": "person"
+        },
+        {
+            "name": "uncle vernon",
+            "type": "people"
+        },
+        {
+            "name": "hedwig",
+            "type": "people"
+        },
+        {
+            "name": "percy",
+            "type": "people"
+        },
+        {
+            "name": "fred",
+            "type": "people"
+        },
+        {
+            "name": "george",
+            "type": "people"
+        },
+        {
+            "name": "ron",
+            "type": "people"
+        },
+        {
+            "name": "bill",
+            "type": "people"
+        },
+        {
+            "name": "charlie",
+            "type": "people"
+        },
+        {
+            "name": "malfoy",
+            "type": "people"
+        },
+        {
+            "name": "crabbe",
+            "type": "people"
+        },
+        {
+            "name": "goyle",
+            "type": "people"
+        },
+        {
+            "name": "hermione granger",
+            "type": "people"
+        },
+        {
+            "name": "neville",
+            "type": "people"
+        },
+        {
+            "name": "abbott",
+            "type": "people"
+        },
+        {
+            "name": "hannah",
+            "type": "people"
+        },
+        {
+            "name": "boot",
+            "type": "people"
+        },
+        {
+            "name": "terry",
+            "type": "people"
+        },
+        {
+            "name": "lavender",
+            "type": "people"
+        },
+        {
+            "name": "bulstrode",
+            "type": "people"
+        },
+        {
+            "name": "millicent",
+            "type": "people"
+        },
+        {
+            "name": "seamus",
+            "type": "people"
+        },
+        {
+            "name": "peeves",
+            "type": "people"
+        },
+        {
+            "name": "quirrell",
+            "type": "people"
+        },
+        {
+            "name": "bloody baron",
+            "type": "people"
+        },
+        {
+            "name": "weasley",
+            "type": "people"
+        },
+        {
+            "name": "filch",
+            "type": "people"
+        },
+        {
+            "name": "madam hooch",
+            "type": "people"
+        },
+        {
+            "name": "snape",
+            "type": "people"
+        },
+        {
+            "name": "mrs. norris",
+            "type": "people"
+        },
+        {
+            "name": "fitch",
+            "type": "people"
+        },
+        {
+            "name": "draco malfoy",
+            "type": "person"
+        },
+        {
+            "name": "ron",
+            "type": "person"
+        },
+        {
+            "name": "malfay",
+            "type": "person"
+        },
+        {
+            "name": "seamus finnigan",
+            "type": "person"
+        },
+        {
+            "name": "charlie",
+            "type": "person"
+        },
+        {
+            "name": "dean thomas",
+            "type": "person"
+        },
+        {
+            "name": "neville",
+            "type": "person"
+        },
+        {
+            "name": "hermione granger",
+            "type": "person"
+        },
+        {
+            "name": "crabbe",
+            "type": "person"
+        },
+        {
+            "name": "goyle",
+            "type": "person"
+        },
+        {
+            "name": "fred",
+            "type": "person"
+        },
+        {
+            "name": "george weasley",
+            "type": "person"
+        },
+        {
+            "name": "madam hooch",
+            "type": "person"
+        },
+        {
+            "name": "parvati patil",
+            "type": "person"
+        },
+        {
+            "name": "pansy parkinson",
+            "type": "person"
+        },
+        {
+            "name": "longbottom",
+            "type": "person"
+        },
+        {
+            "name": "wood",
+            "type": "person"
+        },
+        {
+            "name": "flitwick",
+            "type": "person"
+        },
+        {
+            "name": "peeves",
+            "type": "person"
+        },
+        {
+            "name": "filch",
+            "type": "person"
+        },
+        {
+            "name": "mrs. norris",
+            "type": "person"
+        },
+        {
+            "name": "hermione",
+            "type": "people"
+        },
+        {
+            "name": "nimbus two thousand",
+            "type": "people"
+        },
+        {
+            "name": "oliver wood",
+            "type": "people"
+        },
+        {
+            "name": "comet two sixty",
+            "type": "people"
+        },
+        {
+            "name": "seamus finnigan",
+            "type": "people"
+        },
+        {
+            "name": "parvati patil",
+            "type": "people"
+        },
+        {
+            "name": "wizard baruffio",
+            "type": "people"
+        },
+        {
+            "name": "golden snitch",
+            "type": "people"
+        },
+        {
+            "name": "hermione",
+            "type": "person"
+        },
+        {
+            "name": "snape",
+            "type": "person"
+        },
+        {
+            "name": "mcgonagall",
+            "type": "person"
+        },
+        {
+            "name": "george",
+            "type": "person"
+        },
+        {
+            "name": "nicolas flamel",
+            "type": "person"
+        },
+        {
+            "name": "weasley",
+            "type": "person"
+        },
+        {
+            "name": "malfoy",
+            "type": "person"
+        },
+        {
+            "name": "uncle vernon",
+            "type": "person"
+        },
+        {
+            "name": "percy weasley",
+            "type": "person"
+        },
+        {
+            "name": "bill",
+            "type": "person"
+        },
+        {
+            "name": "weasleys",
+            "type": "person"
+        },
+        {
+            "name": "grindelwald",
+            "type": "person"
+        },
+        {
+            "name": "pomftey",
+            "type": "person"
+        },
+        {
+            "name": "nicolas flamel",
+            "type": "people"
+        },
+        {
+            "name": "voldemort",
+            "type": "person"
+        },
+        {
+            "name": "hedwig",
+            "type": "person"
+        }
+    ],
+    "relations": [
+        {
+            "sourceentity": "you-know-who",
+            "targetentity": "albus dumbledore",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "you-know-who",
+            "targetentity": "mcgonagall",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "you-know-who",
+            "targetentity": "voldemort",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "albus dumbledore",
+            "targetentity": "mcgonagall",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "albus dumbledore",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "albus dumbledore",
+            "targetentity": "voldemort",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "mcgonagall",
+            "targetentity": "albus dumbledore",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "mcgonagall",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "mcgonagall",
+            "targetentity": "voldemort",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "albus dumbledore",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "mcgonagall",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "voldemort",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "voldemort",
+            "targetentity": "albus dumbledore",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "voldemort",
+            "targetentity": "mcgonagall",
+            "relationtype": "antagonistic"
+        },
+        {
+            "sourceentity": "voldemort",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "sirius black",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "dursleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "aunt petunia",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "mr. dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "piers polkiss",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "vernon",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dursleys",
+            "targetentity": "dudley dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dursleys",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dursleys",
+            "targetentity": "aunt petunia",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dursleys",
+            "targetentity": "mr. dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dursleys",
+            "targetentity": "vernon",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "aunt petunia",
+            "targetentity": "dursleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "aunt petunia",
+            "targetentity": "mr. dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "aunt petunia",
+            "targetentity": "vernon",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dudley dursley",
+            "targetentity": "dursleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dudley dursley",
+            "targetentity": "aunt petunia",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dudley dursley",
+            "targetentity": "mr. dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dudley dursley",
+            "targetentity": "vernon",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "dursleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "aunt petunia",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "mr. dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "vernon",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "piers polkiss",
+            "targetentity": "dursleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "piers polkiss",
+            "targetentity": "aunt petunia",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "piers polkiss",
+            "targetentity": "mr. dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "piers polkiss",
+            "targetentity": "vernon",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "marge",
+            "targetentity": "dursleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "marge",
+            "targetentity": "aunt petunia",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "marge",
+            "targetentity": "mr. dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "marge",
+            "targetentity": "vernon",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "vernon",
+            "targetentity": "dursleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "vernon",
+            "targetentity": "aunt petunia",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "vernon",
+            "targetentity": "mr. dursley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "dudley",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "dudley",
+            "targetentity": "harry",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "vernon",
+            "targetentity": "marge",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "piers",
+            "targetentity": "dennis",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "piers",
+            "targetentity": "malcolm",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "piers",
+            "targetentity": "gordon",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "dennis",
+            "targetentity": "piers",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "dennis",
+            "targetentity": "malcolm",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "dennis",
+            "targetentity": "gordon",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "malcolm",
+            "targetentity": "piers",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "malcolm",
+            "targetentity": "dennis",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "malcolm",
+            "targetentity": "gordon",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "gordon",
+            "targetentity": "piers",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "gordon",
+            "targetentity": "dennis",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "gordon",
+            "targetentity": "malcolm",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "marge",
+            "targetentity": "vernon",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "dumbledore",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "quirrell",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "hagrid",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "dumbledore",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "you-know-who",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "dumbledore",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "you-know-who",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "hagrid",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "you-know-who",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "you-know-who",
+            "targetentity": "dumbledore",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "you-know-who",
+            "targetentity": "hagrid",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "you-know-who",
+            "targetentity": "ollivander",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "quirrell",
+            "targetentity": "you-know-who",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "diggle",
+            "targetentity": "dumbledore",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "diggle",
+            "targetentity": "you-know-who",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ollivander",
+            "targetentity": "you-know-who",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hogwarts",
+            "targetentity": "you-know-who",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ollivander",
+            "targetentity": "dumbledore",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ollivander",
+            "targetentity": "hagrid",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ollivander",
+            "targetentity": "quirrell",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "you-know-who",
+            "targetentity": "quirrell",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "you-know-who",
+            "targetentity": "diggle",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "fred",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry potter",
+            "targetentity": "george",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hedwig",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "percy",
+            "targetentity": "fred",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "percy",
+            "targetentity": "george",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "percy",
+            "targetentity": "ron",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "percy",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "george",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "ron",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "george",
+            "targetentity": "percy",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george",
+            "targetentity": "fred",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george",
+            "targetentity": "ron",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "percy",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "fred",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "george",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "bill",
+            "targetentity": "charlie",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "bill",
+            "targetentity": "percy",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "bill",
+            "targetentity": "fred",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "bill",
+            "targetentity": "george",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "bill",
+            "targetentity": "ron",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "charlie",
+            "targetentity": "bill",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "charlie",
+            "targetentity": "percy",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "charlie",
+            "targetentity": "fred",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "charlie",
+            "targetentity": "george",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "charlie",
+            "targetentity": "ron",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "fred",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "george",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "percy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "bill",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "charlie",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "malfoy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "fred",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "george",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "percy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "bill",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "charlie",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "fred",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "george",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "percy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "bill",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "charlie",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "harry potter",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "fred",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "george",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "percy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "bill",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "charlie",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "dumbledore",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "mcgonagall",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "madam hooch",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "abbott",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "hannah",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "boot",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "terry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "bulstrode",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "millicent",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "potter",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "percy",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "ron",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "peeves",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "hermione granger",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "percy",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "ron",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "peeves",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "percy",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "percy",
+            "targetentity": "hermione granger",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "percy",
+            "targetentity": "weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "percy",
+            "targetentity": "ron",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "percy",
+            "targetentity": "peeves",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "quirrell",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "fitch",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "seamus",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "charlie",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "seamus",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "fitch",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "snape",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "seamus",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "quirrell",
+            "targetentity": "snape",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "seamus",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "seamus",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "seamus",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "malfoy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "crabbe",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "goyle",
+            "targetentity": "snape",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "goyle",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "crabbe",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "snape",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "malfoy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "goyle",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "snape",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "charlie",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george",
+            "targetentity": "charlie",
+            "relationtype": "sibling"
+        },
+        {
+            "sourceentity": "george",
+            "targetentity": "snape",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "charlie",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "seamus",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "fitch",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "snape",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "fitch",
+            "targetentity": "snape",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "fitch",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "fitch",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "fitch",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "fitch",
+            "targetentity": "seamus",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "fitch",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "seamus",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "fitch",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "snape",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "hagrid",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "seamus",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "snape",
+            "targetentity": "hermione granger",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "fitch",
+            "targetentity": "weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "dudley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "hagrid",
+            "relationtype": "mentor-student"
+        },
+        {
+            "sourceentity": "dudley",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "malfay",
+            "targetentity": "draco malfoy",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "malfay",
+            "targetentity": "crabbe",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "seamus finnigan",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dean thomas",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione granger",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "crabbe",
+            "targetentity": "malfay",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "wood",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "mrs. norris",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "longbottom",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "flitwick",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "peeves",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "quirrell",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "draco malfoy",
+            "targetentity": "malfay",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "madam hooch",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "pansy parkinson",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "peeves",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "flitwick",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "parvati patil",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "hermione",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "neville",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "seamus finnigan",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "lavender",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "parvati patil",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "wizard baruffio",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "quirrell",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "peeves",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "percy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "bloody baron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "dumbledore",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "crabbe",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "goyle",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "comet two sixty",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "golden snitch",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "nimbus two thousand",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "oliver wood",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "hermione",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "neville",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "seamus finnigan",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "lavender",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "parvati patil",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "wizard baruffio",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "quirrell",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "peeves",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "percy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "bloody baron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "dumbledore",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "crabbe",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "goyle",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "comet two sixty",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "golden snitch",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "nimbus two thousand",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "oliver wood",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "hermione",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "seamus finnigan",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "lavender",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "parvati patil",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "wizard baruffio",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "quirrell",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "peeves",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "percy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "bloody baron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "dumbledore",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "crabbe",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "goyle",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "comet two sixty",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "golden snitch",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "nimbus two thousand",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "neville",
+            "targetentity": "oliver wood",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "neville",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "seamus finnigan",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "lavender",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "parvati patil",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "wizard baruffio",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "quirrell",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "peeves",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "percy",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "bloody baron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "dumbledore",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "crabbe",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "goyle",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "comet two sixty",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "golden snitch",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "nimbus two thousand",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "oliver wood",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "mcgonagall",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "neville",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "seamus finnigan",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "lavender",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "parvati patil",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "weasley",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "wizard baruffio",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "quirrell",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "peeves",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "bloody baron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "dumbledore",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "comet two sixty",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "golden snitch",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "nimbus two thousand",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "malfoy",
+            "targetentity": "oliver wood",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "seamus finnigan",
+            "targetentity": "harry",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "seamus finnigan",
+            "targetentity": "ron",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "seamus finnigan",
+            "targetentity": "neville",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "seamus finnigan",
+            "targetentity": "hermione",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "seamus finnigan",
+            "targetentity": "lavender",
+            "relationtype": "friendship"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "uncle vernon",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "percy weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "bill",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "percy weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasley",
+            "targetentity": "bill",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "percy weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "bill",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "percy weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hagrid",
+            "targetentity": "bill",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "percy weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "george weasley",
+            "targetentity": "bill",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "percy weasley",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "percy weasley",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "percy weasley",
+            "targetentity": "bill",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "bill",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "bill",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "bill",
+            "targetentity": "percy weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "percy weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "fred",
+            "targetentity": "bill",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "uncle vernon",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "hermione",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "weasleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "neville",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "parvati patil",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "pomftey",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "malfoy",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "quirrell",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "snape",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "goyle",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "crabbe",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "nicolas flamel",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "harry",
+            "targetentity": "grindelwald",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "ron",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "hermione",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "weasleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "neville",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "parvati patil",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "pomftey",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "peeves",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "malfoy",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "quirrell",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "snape",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "goyle",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "crabbe",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "nicolas flamel",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "dumbledore",
+            "targetentity": "grindelwald",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "dumbledore",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "weasleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "neville",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "parvati patil",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "pomftey",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "peeves",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "malfoy",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "quirrell",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "snape",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "goyle",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "crabbe",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "nicolas flamel",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "hagrid",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "ron",
+            "targetentity": "grindelwald",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "dumbledore",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "weasleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "neville",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "parvati patil",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "pomftey",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "peeves",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "malfoy",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "quirrell",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "snape",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "goyle",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "crabbe",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "nicolas flamel",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "hagrid",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "hermione",
+            "targetentity": "grindelwald",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "dumbledore",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "ron",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "hermione",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "weasleys",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "neville",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "parvati patil",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "pomftey",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "malfoy",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "quirrell",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "snape",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "goyle",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "crabbe",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "nicolas flamel",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "hagrid",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "filch",
+            "targetentity": "grindelwald",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasleys",
+            "targetentity": "harry",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasleys",
+            "targetentity": "dumbledore",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasleys",
+            "targetentity": "ron",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasleys",
+            "targetentity": "hermione",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasleys",
+            "targetentity": "george weasley",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasleys",
+            "targetentity": "fred",
+            "relationtype": "parent-child"
+        },
+        {
+            "sourceentity": "weasleys",
+            "targetentity": "neville",
+            "relationtype": "parent-child"
+        }
+    ]
+}

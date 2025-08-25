@@ -1,0 +1,964 @@
+{
+  "entities": [
+    {
+      "name": "availability",
+      "type": "quality attribute"
+    },
+    {
+      "name": "ping/echo",
+      "type": "tactic"
+    },
+    {
+      "name": "monitor",
+      "type": "tactic"
+    },
+    {
+      "name": "heartbeat",
+      "type": "tactic"
+    },
+    {
+      "name": "timestamp",
+      "type": "tactic"
+    },
+    {
+      "name": "sanity checking",
+      "type": "tactic"
+    },
+    {
+      "name": "condition monitoring",
+      "type": "tactic"
+    },
+    {
+      "name": "voting",
+      "type": "tactic"
+    },
+    {
+      "name": "exception",
+      "type": "tactic"
+    },
+    {
+      "name": "self-test",
+      "type": "tactic"
+    },
+    {
+      "name": "active redundancy",
+      "type": "tactic"
+    },
+    {
+      "name": "passive redundancy",
+      "type": "tactic"
+    },
+    {
+      "name": "spare",
+      "type": "tactic"
+    },
+    {
+      "name": "exception handling",
+      "type": "tactic"
+    },
+    {
+      "name": "rollback",
+      "type": "tactic"
+    },
+    {
+      "name": "software upgrade",
+      "type": "tactic"
+    },
+    {
+      "name": "retry",
+      "type": "tactic"
+    },
+    {
+      "name": "ignore faulty",
+      "type": "tactic"
+    },
+    {
+      "name": "degradation",
+      "type": "tactic"
+    },
+    {
+      "name": "reconfiguration",
+      "type": "tactic"
+    },
+    {
+      "name": "shadow",
+      "type": "tactic"
+    },
+    {
+      "name": "state resynchronization",
+      "type": "tactic"
+    },
+    {
+      "name": "escalating",
+      "type": "tactic"
+    },
+    {
+      "name": "non-stop forwarding",
+      "type": "tactic"
+    },
+    {
+      "name": "removal from service",
+      "type": "tactic"
+    },
+    {
+      "name": "transactions",
+      "type": "tactic"
+    },
+    {
+      "name": "transactions",
+      "type": "tactic"
+    },
+    {
+      "name": "predictive model",
+      "type": "tactic"
+    },
+    {
+      "name": "exception prevention",
+      "type": "tactic"
+    },
+    {
+      "name": "increase competence set",
+      "type": "tactic"
+    },
+    {
+      "name": "interoperability",
+      "type": "quality attribute"
+    },
+    {
+      "name": "discover service",
+      "type": "tactic"
+    },
+    {
+      "name": "orchestrate",
+      "type": "tactic"
+    },
+    {
+      "name": "tailor interface",
+      "type": "tactic"
+    },
+    {
+      "name": "modifiability",
+      "type": "quality attribute"
+    },
+    {
+      "name": "split module",
+      "type": "tactic"
+    },
+    {
+      "name": "increase semantic coherence",
+      "type": "tactic"
+    },
+    {
+      "name": "encapsulate",
+      "type": "tactic"
+    },
+    {
+      "name": "use an intermediary",
+      "type": "tactic"
+    },
+    {
+      "name": "restrict dependencies",
+      "type": "tactic"
+    },
+    {
+      "name": "refactor",
+      "type": "tactic"
+    },
+    {
+      "name": "abstract common services",
+      "type": "tactic"
+    },
+    {
+      "name": "performance",
+      "type": "quality attribute"
+    },
+    {
+      "name": "manage sampling rate",
+      "type": "tactic"
+    },
+    {
+      "name": "limit event response",
+      "type": "tactic"
+    },
+    {
+      "name": "prioritize events",
+      "type": "tactic"
+    },
+    {
+      "name": "reduce overhead",
+      "type": "tactic"
+    },
+    {
+      "name": "bound execution times",
+      "type": "tactic"
+    },
+    {
+      "name": "increase resource efficiency",
+      "type": "tactic"
+    },
+    {
+      "name": "increase resources",
+      "type": "tactic"
+    },
+    {
+      "name": "introduce concurrency",
+      "type": "tactic"
+    },
+    {
+      "name": "maintain multiple copies of computations",
+      "type": "tactic"
+    },
+    {
+      "name": "maintain multiple copies of data",
+      "type": "tactic"
+    },
+    {
+      "name": "bound queue sizes",
+      "type": "tactic"
+    },
+    {
+      "name": "schedule resources",
+      "type": "tactic"
+    },
+    {
+      "name": "security",
+      "type": "tactic"
+    },
+    {
+      "name": "detect intrusion",
+      "type": "tactic"
+    },
+    {
+      "name": "detect service denial",
+      "type": "tactic"
+    },
+    {
+      "name": "verify message integrity",
+      "type": "tactic"
+    },
+    {
+      "name": "detect message delay",
+      "type": "tactic"
+    },
+    {
+      "name": "identify actors",
+      "type": "tactic"
+    },
+    {
+      "name": "authenticate actors",
+      "type": "tactic"
+    },
+    {
+      "name": "authorize actors",
+      "type": "tactic"
+    },
+    {
+      "name": "limit access",
+      "type": "tactic"
+    },
+    {
+      "name": "limit exposure",
+      "type": "tactic"
+    },
+    {
+      "name": "encrypt data",
+      "type": "tactic"
+    },
+    {
+      "name": "separate entities",
+      "type": "tactic"
+    },
+    {
+      "name": "change default settings",
+      "type": "tactic"
+    },
+    {
+      "name": "revoke access",
+      "type": "tactic"
+    },
+    {
+      "name": "lock computer",
+      "type": "tactic"
+    },
+    {
+      "name": "inform actors",
+      "type": "tactic"
+    },
+    {
+      "name": "maintain audit trail",
+      "type": "tactic"
+    },
+    {
+      "name": "restore",
+      "type": "tactic"
+    },
+    {
+      "name": "see availability",
+      "type": "tactic"
+    },
+    {
+      "name": "testability",
+      "type": "tactic"
+    },
+    {
+      "name": "specialized interfaces",
+      "type": "tactic"
+    },
+    {
+      "name": "record/playback",
+      "type": "tactic"
+    },
+    {
+      "name": "localize state storage",
+      "type": "tactic"
+    },
+    {
+      "name": "abstract data sources",
+      "type": "tactic"
+    },
+    {
+      "name": "sandbox",
+      "type": "tactic"
+    },
+    {
+      "name": "executable assertions",
+      "type": "tactic"
+    },
+    {
+      "name": "limit structural complexity",
+      "type": "tactic"
+    },
+    {
+      "name": "limit nondeterminism",
+      "type": "tactic"
+    },
+    {
+      "name": "usability",
+      "type": "tactic"
+    },
+    {
+      "name": "cancel",
+      "type": "tactic"
+    },
+    {
+      "name": "undo",
+      "type": "tactic"
+    },
+    {
+      "name": "pause/resume",
+      "type": "tactic"
+    },
+    {
+      "name": "aggregate",
+      "type": "tactic"
+    },
+    {
+      "name": "maintain task model",
+      "type": "tactic"
+    },
+    {
+      "name": "maintain user model",
+      "type": "tactic"
+    },
+    {
+      "name": "maintain system model",
+      "type": "tactic"
+    },
+    {
+      "name": "layered",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "broker",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "mvc (model-view-controller)",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "pipe-and-filter",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "client-server",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "p2p",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "service-oriented architecture",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "publish-subscribe",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "map-reduce",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "shared-data",
+      "type": "architectural pattern"
+    },
+    {
+      "name": "multi-tier",
+      "type": "architectural pattern"
+    }
+  ],
+  "relations": [
+    {
+      "sourceentity": "ping/echo",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "monitor",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "heartbeat",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "sanity checking",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "condition monitoring",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "voting",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "exception detection",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "self-test",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "active redundancy",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "passive redundancy",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "spare",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "exception handling",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "rollback",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "software upgrade",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "retry",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "ignore faulty behavior",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "degradation",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "reconfiguration",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "shadow",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "state resynchronization",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "escalating restart",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "non-stop forwarding",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "removal from service",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "transactions",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "predictive model",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "exception prevention",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "increase competence set",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "discover service",
+      "relationtype": "improve",
+      "targetentity": "interoperability"
+    },
+    {
+      "sourceentity": "orchestrate",
+      "relationtype": "improve",
+      "targetentity": "interoperability"
+    },
+    {
+      "sourceentity": "tailor interface",
+      "relationtype": "improve",
+      "targetentity": "interoperability"
+    },
+    {
+      "sourceentity": "split module",
+      "relationtype": "improve",
+      "targetentity": "modifiability"
+    },
+    {
+      "sourceentity": "increase semantic coherence",
+      "relationtype": "improve",
+      "targetentity": "modifiability"
+    },
+    {
+      "sourceentity": "encapsulate",
+      "relationtype": "improve",
+      "targetentity": "modifiability"
+    },
+    {
+      "sourceentity": "use an intermediary",
+      "relationtype": "improve",
+      "targetentity": "modifiability"
+    },
+    {
+      "sourceentity": "restrict dependencies",
+      "relationtype": "improve",
+      "targetentity": "modifiability"
+    },
+    {
+      "sourceentity": "refactor",
+      "relationtype": "improve",
+      "targetentity": "modifiability"
+    },
+    {
+      "sourceentity": "abstract common services",
+      "relationtype": "improve",
+      "targetentity": "modifiability"
+    },
+    {
+      "sourceentity": "manage sampling rate",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "limit event response",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "prioritize events",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "reduce overhead",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "bound execution times",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "increase resource efficiency",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "increase resources",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "introduce concurrency",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "maintain multiple copies of computations",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "maintain multiple copies of data",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "bound queue sizes",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "schedule resources",
+      "relationtype": "improve",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "detect intrusion",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "detect service denial",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "verify message integrity",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "detect message delay",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "dentify actors",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "authenticate actors",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "authorize actors",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "limit access",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "limit exposure",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "encrypt data",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "separate entities",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "change default settings",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "revoke access",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "lock computer",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "inform actors",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "maintain audit trail",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "restore",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "see availability",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "specialized interfaces",
+      "relationtype": "improve",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "record/playback",
+      "relationtype": "improve",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "localize state storage",
+      "relationtype": "improve",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "abstract data sources",
+      "relationtype": "improve",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "sandbox",
+      "relationtype": "improve",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "executable assertions",
+      "relationtype": "improve",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "limit structural complexity",
+      "relationtype": "improve",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "limit nondeterminism",
+      "relationtype": "improve",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "cancel",
+      "relationtype": "improve",
+      "targetentity": "usability"
+    },
+    {
+      "sourceentity": "undo",
+      "relationtype": "improve",
+      "targetentity": "usability"
+    },
+    {
+      "sourceentity": "pause/resume",
+      "relationtype": "improve",
+      "targetentity": "usability"
+    },
+    {
+      "sourceentity": "aggregate",
+      "relationtype": "improve",
+      "targetentity": "usability"
+    },
+    {
+      "sourceentity": "maintain task model",
+      "relationtype": "improve",
+      "targetentity": "usability"
+    },
+    {
+      "sourceentity": "maintain user model",
+      "relationtype": "improve",
+      "targetentity": "usability"
+    },
+    {
+      "sourceentity": "maintain system model",
+      "relationtype": "improve",
+      "targetentity": "usability"
+    },
+    {
+      "sourceentity": "increase resource efficiency",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "introduce concurrency",
+      "relationtype": "improve",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "maintain multiple copies",
+      "relationtype": "improve",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "manage sampling rate",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "introduce concurrency",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "maintain multiple copies",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "load balancing",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "reduce overhead",
+      "relationtype": "improve",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "map-reduce",
+      "relationtype": "hinder",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "p2p",
+      "relationtype": "hinder",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "map-reduce",
+      "relationtype": "hinder",
+      "targetentity": "modifiability"
+    },
+    {
+      "sourceentity": "layered",
+      "relationtype": "hinder",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "layered",
+      "relationtype": "hinder",
+      "targetentity": "modifiability"
+    },
+    {
+      "sourceentity": "broker",
+      "relationtype": "hinder",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "broker",
+      "relationtype": "hinder",
+      "targetentity": "testability"
+    },
+    {
+      "sourceentity": "broker",
+      "relationtype": "hinder",
+      "targetentity": "security"
+    },
+    {
+      "sourceentity": "mvc (model-view-controller)",
+      "relationtype": "hinder",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "pipe-and-filter",
+      "relationtype": "hinder",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "pipe-and-filter",
+      "relationtype": "hinder",
+      "targetentity": "interoperability"
+    },
+    {
+      "sourceentity": "p2p",
+      "relationtype": "hinder",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "p2p",
+      "relationtype": "hinder",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "service-oriented architecture",
+      "relationtype": "hinder",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "publish-subscribe",
+      "relationtype": "hinder",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "shared-data",
+      "relationtype": "hinder",
+      "targetentity": "performance"
+    },
+    {
+      "sourceentity": "shared-data",
+      "relationtype": "hinder",
+      "targetentity": "availability"
+    },
+    {
+      "sourceentity": "shared-data",
+      "relationtype": "hinder",
+      "targetentity": "modifiability"
+    },
+    {
+      "sourceentity": "multi-tier",
+      "relationtype": "hinder",
+      "targetentity": "modifiability"
+    }
+  ]
+}

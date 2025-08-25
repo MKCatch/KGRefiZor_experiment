@@ -1,0 +1,76 @@
+{
+    "entities": [
+        {
+            "name": "modifiability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "resource files",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "11.1 u sability general scenario",
+            "type": "tactic"
+        },
+        {
+            "name": "11.2 t actics for usability",
+            "type": "tactic"
+        },
+        {
+            "name": "mvc",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "service-oriented architecture",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "soa",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "microsoft’s msmq",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "enterprise resource planning",
+            "type": "architectural pattern"
+        },
+        {
+            "name": "modifiability",
+            "type": "architectural pattern"
+        }
+    ],
+    "relations": [
+        {
+            "sourceentity": "resource files",
+            "targetentity": "modifiability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "mvc",
+            "targetentity": "11.1 u sability general scenario",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "mvc",
+            "targetentity": "11.2 t actics for usability",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "mvc",
+            "targetentity": "enterprise resource planning",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "microsoft’s msmq",
+            "targetentity": "soa",
+            "relationtype": "improve"
+        },
+        {
+            "sourceentity": "microsoft’s msmq",
+            "targetentity": "service-oriented architecture",
+            "relationtype": "improve"
+        }
+    ]
+}

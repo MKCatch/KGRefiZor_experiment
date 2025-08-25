@@ -1,0 +1,32 @@
+{
+    "entities": [
+        {
+            "name": "client - server pattern",
+            "type": "tactic"
+        },
+        {
+            "name": "modifiability",
+            "type": "quality attribute"
+        },
+        {
+            "name": "queuing theory",
+            "type": "tactic"
+        },
+        {
+            "name": "realtime scheduling theory",
+            "type": "tactic"
+        }
+    ],
+    "relations": [
+        {
+            "sourceentity": "queuing theory",
+            "relationtype": "improve",
+            "targetentity": "realtime scheduling theory"
+        },
+        {
+            "sourceentity": "realtime scheduling theory",
+            "relationtype": "improve",
+            "targetentity": "queuing theory"
+        }
+    ]
+}
