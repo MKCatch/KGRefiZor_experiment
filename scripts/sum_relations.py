@@ -6,15 +6,18 @@ current_dir = os.path.dirname(current_file_path)
 parent_dir = os.path.dirname(current_dir)
 
 # 计算准确率、召回率与f1
+# 数据集
+dataset = 'harry'
+path = "result/result_"+dataset+"/"
 # 真实值
-truedata = json.load(open(os.path.join(current_dir, "result_end.json"), "r", encoding="utf-8"))
+truedata = json.load(open(os.path.join(parent_dir, path+"result_end.json"), "r", encoding="utf-8"))
 
 
 # 计算函数
 def count(name):
     tp = 0
     true = []
-    data = json.load(open(os.path.join(current_dir, name+".json"), "r", encoding="utf-8"))
+    data = json.load(open(os.path.join(parent_dir, path+name+".json"), "r", encoding="utf-8"))
     for d in data["relations"]:
         if d in truedata["relations"] and not d in true:
             tp += 1

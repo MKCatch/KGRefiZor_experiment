@@ -3,12 +3,13 @@
 The **KGRefiZor_experiment** directory contains the datasets, fine-tuning configurations, LoRA weight files, experimental results, and statistical scripts used in our experiments.  
 
 ## Datasets
-Our experiments are conducted on three datasets: [Harry Potter](./dataset/result_harry.json), [Software Architecture Practices](./dataset/result_sa.json), and [DocRED](./dataset/result_DocRED_train.json).  
-We provide JSON-format versions of the Harry Potter and Software Architecture Practices and a train dataset of DocRED, while [other](https://github.com/thunlp/DocRED.git) are linked to its official GitHub repository.  
+Our experiments involve three datasets: [Harry Potter](./dataset/result_harry.json), [Software Architecture ](./dataset/result_sa.json), and [DocRED](./dataset/result_DocRED_train.json).  
+We provide JSON-format versions of the Harry Potter and Software Architecture  and a train dataset of DocRED, while [the full version of DocRED](https://github.com/thunlp/DocRED.git) are linked to its official GitHub repository.  
 
 ## Fine-tuning Configuration
-We fine-tuned the models using [LLaMAFactory](https://github.com/hiyouga/LLaMA-Factory/blob/main/README_zh.md).  
-The fine-tuning configuration is as follows:  
+We fine-tuned the models using [LLaMAFactory](https://github.com/hiyouga/LLaMA-Factory/blob/main/README.md).  
+The fine-tuning configuration on harry dataset is as follows:  
+### LlaMA
 ```bash 
 CUDA_VISIBLE_DEVICES=0 llamafactory-cli train \
 --stage sft \
@@ -18,6 +19,38 @@ CUDA_VISIBLE_DEVICES=0 llamafactory-cli train \
 --dataset_dir ./data \
 --output_dir ./saves/llama3_finetune_big \
 --template llama3 \
+--quantization_method bnb \
+--finetuning_type lora \
+--quantization_bit 4 \
+--overwrite_cache \
+--overwrite_output_dir \
+--cutoff_len 3050 \
+--preprocessing_num_workers 16 \
+--per_device_train_batch_size 1 \
+--per_device_eval_batch_size 1 \
+--gradient_accumulation_steps 32 \
+--lr_scheduler_type cosine \
+--logging_steps 50 \
+--warmup_steps 20 \
+--save_steps 1000 \
+--eval_steps 500 \
+--learning_rate 5e-5 \
+--num_train_epochs 5.0 \
+--val_size 0.1 \
+--plot_loss \
+--fp16 \
+--trust_remote_code True
+```
+### GLM
+```bash
+CUDA_VISIBLE_DEVICES=0 llamafactory-cli train \
+--stage sft \
+--do_train \
+--model_name_or_path THUDM/glm-4-9b-chat  \
+--dataset docred_llama3_format \
+--dataset_dir ./data \
+--output_dir  ./saves/glm4_finetune_big \
+--template glm4 \
 --quantization_method bnb \
 --finetuning_type lora \
 --quantization_bit 4 \
@@ -56,18 +89,31 @@ The fine-tuned model can be utilized by executing the command below.
 ```bash 
 CUDA_VISIBLE_DEVICES=0 llamafactory-cli webchat \
 --model_name_or_path meta-llama/Llama-3.1-8B-Instruct \
---adapter_name_or_path ./saves/llama3_finetune_big  \
+--adapter_name_or_path ./saves/llama3_finetune_brief \
 --template llama3 \
 --finetuning_type lora
 ```
 By modifying `adapter_name_or_path`, you can apply different LoRA weights.
+Such as:
+
+```bash
+CUDA_VISIBLE_DEVICES=0 llamafactory-cli webchat \
+--model_name_or_path meta-llama/Llama-3.1-8B-Instruct \
+--adapter_name_or_path ./saves/llama3_finetune_detail  \
+--template llama3 \
+--finetuning_type lora
+```
 
 ## Experimental Results and Statistical Scripts
-We provide both the experimental results and the corresponding statistical scripts. The [result](./result/) contains outputs from the [Harry Potter](./result/result_harry/) and [Software Architecture Practices](./result/result_sa/) datasets. 
+We provide both the experimental results and the corresponding statistical scripts. The [result](./result/) contains outputs from the [Harry Potter](./result/result_harry/) and [Software Architecture ](./result/result_sa/) datasets. 
 
 Both folders contain files that adhere to the same naming convention. The files are described as follows:  
+| Scripts                                | Description                        |
+|-----------------------------------------|------------------------------------|
+| [sum_entities.py](./scripts/sum_entities.py)            | Entity statistical script         |
+| [sum_relations.py](./scripts/sum_relations.py)           | Relation statistical script       |
 
-| Filename                                | Description                        |
+| Result                                | Description                        |
 |-----------------------------------------|------------------------------------|
 | result_end.json            | Ground truth                        |
 | result_glm_brief.json      | Results of GLM + *brief* prompt     |
@@ -82,5 +128,3 @@ Both folders contain files that adhere to the same naming convention. The files 
 | result_llama_ft_brief.json | Results of fine-tuned LLaMA + *brief* prompt |
 | result_llama_ft_detail.json| Results of fine-tuned LLaMA + *detailed* prompt |
 | result.json                | KGRefiZor results                   |
-| sum_entities.py            | Entity summarization script         |
-| sum_relations.py           | Relation summarization script       |
