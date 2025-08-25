@@ -4,7 +4,7 @@ The **KGRefiZor_experiment** directory contains the datasets, fine-tuning config
 
 ## Datasets
 Our experiments are conducted on three datasets: [Harry Potter](./dataset/result_harry.json), [Software Architecture Practices](./dataset/result_sa.json), and [DocRED](./dataset/result_DocRED_train.json).  
-We provide JSON-format versions of the Harry Potter and Software Architecture Practices and a train version of DocRED, while [other](https://github.com/thunlp/DocRED.git) are linked to its official GitHub repository.  
+We provide JSON-format versions of the Harry Potter and Software Architecture Practices and a train dataset of DocRED, while [other](https://github.com/thunlp/DocRED.git) are linked to its official GitHub repository.  
 
 ## Fine-tuning Configuration
 We fine-tuned the models using [LLaMAFactory](https://github.com/hiyouga/LLaMA-Factory/blob/main/README_zh.md).  
