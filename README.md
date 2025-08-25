@@ -4,7 +4,7 @@ The **KGRefiZor_experiment** directory contains the datasets, fine-tuning config
 
 ## Datasets
 Our experiments involve three datasets: [Harry Potter](./dataset/result_harry.json), [Software Architecture ](./dataset/result_sa.json), and [DocRED](./dataset/result_DocRED_train.json).  
-We provide JSON-format versions of the Harry Potter and Software Architecture  and a train dataset of DocRED, while [the full version of DocRED](https://github.com/thunlp/DocRED.git) are linked to its official GitHub repository.  
+We provide JSON-format versions of the Harry Potter and Software Architecture  and a train dataset of DocRED, while [the full version of DocRED](https://github.com/thunlp/DocRED.git) is to its official GitHub repository.  
 
 ## Fine-tuning Configuration
 We fine-tuned the models using [LLaMAFactory](https://github.com/hiyouga/LLaMA-Factory/blob/main/README.md).  
@@ -84,17 +84,9 @@ We provide four sets of LoRA weights. Due to its large size, we have hosted it o
 | [glm4_finetune_brief](https://drive.google.com/drive/folders/1V8dNsTFULmUQLOh7ZkOyQpXcIMb-3yNB?usp=sharing)       | Fine-tuned GLM using the *brief* prompt |
 | [glm4_finetune_detail](https://drive.google.com/drive/folders/111M7hNjQpjXgZ8tjf90A2Tx5E2jdN1O9?usp=sharing)     | Fine-tuned GLM using the *detailed* prompt |
 
-The fine-tuned model can be utilized by executing the command below.
+The fine-tuned model can be run using LLaMAFactory.
 
-```bash 
-CUDA_VISIBLE_DEVICES=0 llamafactory-cli webchat \
---model_name_or_path meta-llama/Llama-3.1-8B-Instruct \
---adapter_name_or_path ./saves/llama3_finetune_brief \
---template llama3 \
---finetuning_type lora
-```
-By modifying `adapter_name_or_path`, you can apply different LoRA weights.
-Such as:
+For example:
 
 ```bash
 CUDA_VISIBLE_DEVICES=0 llamafactory-cli webchat \
@@ -103,6 +95,10 @@ CUDA_VISIBLE_DEVICES=0 llamafactory-cli webchat \
 --template llama3 \
 --finetuning_type lora
 ```
+
+By modifying `model_name_or_path`, `adapter_name_or_path`, `template`, you can apply different LoRA weights on different models.
+
+Detailed descriptions of the parameters can be found in the [LLaMAFactory](https://github.com/hiyouga/LLaMA-Factory/blob/main/README.md) documentation.
 
 ## Experimental Results and Statistical Scripts
 We provide both the experimental results and the corresponding statistical scripts. The [result](./result/) contains outputs from the [Harry Potter](./result/result_harry/) and [Software Architecture ](./result/result_sa/) datasets. 
