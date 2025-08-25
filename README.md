@@ -42,21 +42,30 @@ CUDA_VISIBLE_DEVICES=0 llamafactory-cli train \
 ```
 
 ## LoRA Weights
-We provide four sets of LoRA weights. Due to its large size, we have hosted it on [Google Cloud](). The explanation is provided below.
+We provide four sets of LoRA weights. Due to its large size, we have hosted it on [Google Cloud](https://drive.google.com/drive/folders/1P-5YiLArB6UlzbZDL07eY8ZR8m7YgFpg?usp=sharing). The explanation is provided below.
 
 | LoRA Weights            | Description                       |
 |--------------------------|-----------------------------------|
-| [llama3_finetune_brief]()   | Fine-tuned LLaMA using the *brief* prompt |
-| [llama3_finetune_detail]() | Fine-tuned LLaMA using the *detailed* prompt |
-| [glm4_finetune_brief]()       | Fine-tuned GLM using the *brief* prompt |
-| [glm4_finetune_detail]()     | Fine-tuned GLM using the *detailed* prompt |
+| [llama3_finetune_brief](https://drive.google.com/drive/folders/1TT9zYg2Sx26qHin3G5Nnz7siLiSa9aOt?usp=sharing)   | Fine-tuned LLaMA using the *brief* prompt |
+| [llama3_finetune_detail](https://drive.google.com/drive/folders/19teJ6ssqNzSHE13V3xqTJzo9nCpI0i7e?usp=sharing) | Fine-tuned LLaMA using the *detailed* prompt |
+| [glm4_finetune_brief](https://drive.google.com/drive/folders/1V8dNsTFULmUQLOh7ZkOyQpXcIMb-3yNB?usp=sharing)       | Fine-tuned GLM using the *brief* prompt |
+| [glm4_finetune_detail](https://drive.google.com/drive/folders/111M7hNjQpjXgZ8tjf90A2Tx5E2jdN1O9?usp=sharing)     | Fine-tuned GLM using the *detailed* prompt |
 
-By applying these LoRA weights, one can reproduce our fine-tuned models.  
+The fine-tuned model can be utilized by executing the command below.
+
+```bash 
+CUDA_VISIBLE_DEVICES=0 llamafactory-cli webchat \
+--model_name_or_path meta-llama/Llama-3.1-8B-Instruct \
+--adapter_name_or_path ./saves/llama3_finetune_big  \
+--template llama3 \
+--finetuning_type lora
+```
+By modifying `adapter_name_or_path`, you can apply different LoRA weights.
 
 ## Experimental Results and Statistical Scripts
 We provide both the experimental results and the corresponding statistical scripts. The [result](./result/) contains outputs from the [Harry Potter](./result/result_harry/) and [Software Architecture Practices](./result/result_sa/) datasets. 
 
-The files are described as follows:  
+Both folders contain files that adhere to the same naming convention. The files are described as follows:  
 
 | Filename                                | Description                        |
 |-----------------------------------------|------------------------------------|
